@@ -2,81 +2,81 @@
 #include <cstdlib>
 #include <string>
 
-// Функция для преобразования чисел в текст
+// Р¤СѓРЅРєС†РёСЏ РґР»СЏ РїСЂРµРѕР±СЂР°Р·РѕРІР°РЅРёСЏ С‡РёСЃРµР» РІ С‚РµРєСЃС‚
 std::string numberToText(int num) {
     if (num == 0) {
-        return "ноль";
+        return "РЅРѕР»СЊ";
     }
 
     std::string result{};
 
-    if (num < 0) {                      //Обработка отрицательных чисел
-        result += "минус ";
+    if (num < 0) {                      //РћР±СЂР°Р±РѕС‚РєР° РѕС‚СЂРёС†Р°С‚РµР»СЊРЅС‹С… С‡РёСЃРµР»
+        result += "РјРёРЅСѓСЃ ";
         num = -num;
     }
 
     int ten = num / 10;
     int unit = num % 10;
 
-    if (num >= 10 && num <= 19) {       // Обработка чисел от 10 до 19
+    if (num >= 10 && num <= 19) {       // ГЋГЎГ°Г ГЎГ®ГІГЄГ  Г·ГЁГ±ГҐГ« Г®ГІ 10 Г¤Г® 19
         switch (num) {
         case 10:
-            result += "десять";
+            result += "РґРµСЃСЏС‚СЊ";
             break;
         case 11:
-            result += "одиннадцать";
+            result += "РѕРґРёРЅРЅР°РґС†Р°С‚СЊ";
             break;
         case 12:
-            result += "двенадцать";
+            result += "РґРІРµРЅР°РґС†Р°С‚СЊ";
             break;
         case 13:
-            result += "тринадцать";
+            result += "С‚СЂРёРЅР°РґС†Р°С‚СЊ";
             break;
         case 14:
-            result += "четырнадцать";
+            result += "С‡РµС‚С‹СЂРЅР°РґС†Р°С‚СЊ";
             break;
         case 15:
-            result += "пятнадцать";
+            result += "РїСЏС‚РЅР°РґС†Р°С‚СЊ";
             break;
         case 16:
-            result += "шестнадцать";
+            result += "С€РµСЃС‚РЅР°РґС†Р°С‚СЊ";
             break;
         case 17:
-            result += "семнадцать";
+            result += "СЃРµРјРЅР°РґС†Р°С‚СЊ";
             break;
         case 18:
-            result += "восемнадцать";
+            result += "РІРѕСЃРµРјРЅР°РґС†Р°С‚СЊ";
             break;
         case 19:
-            result += "девятнадцать";
+            result += "РґРµРІСЏС‚РЅР°РґС†Р°С‚СЊ";
             break;
         }
     }
-    else {                                // Обработка десятков
+    else {                                // РћР±СЂР°Р±РѕС‚РєР° РґРµСЃСЏС‚РєРѕРІ
         switch (ten) {
         case 2:
-            result += "двадцать";
+            result += "РґРІР°РґС†Р°С‚СЊ";
             break;
         case 3:
-            result += "тридцать";
+            result += "С‚СЂРёРґС†Р°С‚СЊ";
             break;
         case 4:
-            result += "сорок";
+            result += "СЃРѕСЂРѕРє";
             break;
         case 5:
-            result += "пятьдесят";
+            result += "РїСЏС‚СЊРґРµСЃСЏС‚";
             break;
         case 6:
-            result += "шестьдесят";
+            result += "С€РµСЃС‚СЊРґРµСЃСЏС‚";
             break;
         case 7:
-            result += "семьдесят";
+            result += "СЃРµРјСЊРґРµСЃСЏС‚";
             break;
         case 8:
-            result += "восемьдесят";
+            result += "РІРѕСЃРµРјСЊРґРµСЃСЏС‚";
             break;
         case 9:
-            result += "девяносто";
+            result += "РґРµРІСЏРЅРѕСЃС‚Рѕ";
             break;
         }
 
@@ -84,33 +84,33 @@ std::string numberToText(int num) {
             result += " ";
         }
 
-        switch (unit) {                    // Обработка единиц
+        switch (unit) {                    // РћР±СЂР°Р±РѕС‚РєР° РµРґРёРЅРёС†
         case 1:
-            result += "один";
+            result += "РѕРґРёРЅ";
             break;
         case 2:
-            result += "два";
+            result += "РґРІР°";
             break;
         case 3:
-            result += "три";
+            result += "С‚СЂРё";
             break;
         case 4:
-            result += "четыре";
+            result += "С‡РµС‚С‹СЂРµ";
             break;
         case 5:
-            result += "пять";
+            result += "РїСЏС‚СЊ";
             break;
         case 6:
-            result += "шесть";
+            result += "С€РµСЃС‚СЊ";
             break;
         case 7:
-            result += "семь";
+            result += "СЃРµРјСЊ";
             break;
         case 8:
-            result += "восемь";
+            result += "РІРѕСЃРµРјСЊ";
             break;
         case 9:
-            result += "девять";
+            result += "РґРµРІСЏС‚СЊ";
             break;
         }
     }
@@ -122,26 +122,26 @@ int main() {
 
     int var1, var2;
 
-    std::cout << "Введите целое число: ";
+    std::cout << "Р’РІРµРґРёС‚Рµ С†РµР»РѕРµ С‡РёСЃР»Рѕ: ";
     std::cin >> var1;
-    std::cout << "Введите целое число: ";
+    std::cout << Р’РІРµРґРёС‚Рµ С†РµР»РѕРµ С‡РёСЃР»Рѕ: ";
     std::cin >> var2;
 
     if (var1 <= -100 || var1 >= 100 || var2 <= -100 || var2 >= 100) {
-        std::cout << "Ошибка! Одно из чисел вне диапазона!" << std::endl;
+        std::cout << "РћС€РёР±РєР°! РћРґРЅРѕ РёР· С‡РёСЃРµР» РІРЅРµ РґРёР°РїР°Р·РѕРЅР°!" << std::endl;
     }
     else {
         std::string text1 = numberToText(var1);
         std::string text2 = numberToText(var2);
 
         if (var1 < var2) {
-            std::cout << text1 << " меньше чем " << text2 << std::endl;
+            std::cout << text1 << " РјРµРЅСЊС€Рµ С‡РµРј " << text2 << std::endl;
         }
         else if (var1 > var2) {
-            std::cout << text1 << " больше чем " << text2 << std::endl;
+            std::cout << text1 << " Р±РѕР»СЊС€Рµ С‡РµРј " << text2 << std::endl;
         }
         else {
-            std::cout << text1 << " равно " << text2 << std::endl;
+            std::cout << text1 << " СЂР°РІРЅРѕ " << text2 << std::endl;
         }
     }
 
